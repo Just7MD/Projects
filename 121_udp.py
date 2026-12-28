@@ -2,11 +2,11 @@
 import socket as sk
 from threading import Thread
 
-ip = "0.0.0.0"
-port = 4444 # listening port, change if needed
+ip = "0.0.0.0" # listening ip for listening on all interfaces, change if necessary
+port = 4444 # listening port, change if necessary
 
 target = "192.168.1.10" # target ip, change
-target_port = 4444 # target port, change if needed
+target_port = 4444 # target port, change if necessary
 
 peer = sk.socket(sk.AF_INET, sk.SOCK_DGRAM)
 
