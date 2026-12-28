@@ -5,4 +5,4 @@ swap.py: basic web fuzzer simillar to ffuf (but much worse), where every SWAP ge
 
 121_udp.py: basic messaging over LAN 121 udp
 
-hashcrack.py: very basic hash cracker (no threading for same reason)
+hashcrack.py: very basic hash cracker (no threading for the same reason as swap.py)
