@@ -15,13 +15,13 @@ def recv():
 
     while True:
         data, addr = peer.recvfrom(1024)
-        print(f"received: {data.decode()}")
+        print(f"[+] received: {data.decode()}")
 
 def send():
     while True:
         data = input()
         peer.sendto(data.encode(), (target, target_port))
-        print(f"you: {data}")
+        print(f"[*]     sent: {data}")
 
 r = Thread(target=recv, daemon=True)
 s = Thread(target=send, daemon=True)
